@@ -1,0 +1,13 @@
+{
+  "name": "llm-validator-root",
+  "version": "1.0.0",
+  "description": "LLM Validator with Ollama integration",
+  "main": "llm-validator/server.js",
+  "scripts": {
+    "start": "node llm-validator/server.js",
+    "dev": "node llm-validator/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
